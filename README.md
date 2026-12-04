@@ -35,7 +35,7 @@ condition, icon, humidity, wind, pressure, and visibility.
 ![Error](screenshots/error.png)
 
 ## Live Demo
-Deployed on Vercel: https://your-app.vercel.app
+Deployed on Vercel: https://101550625-comp3123-labtest2.vercel.app
 
 ## Notes
 - Units set to metric (°C).
