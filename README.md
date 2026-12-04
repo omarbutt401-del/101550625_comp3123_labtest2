@@ -29,10 +29,6 @@ condition, icon, humidity, wind, pressure, and visibility.
 - Loading and error states
 - Responsive layout
 
-## Screenshots
-![Home](screenshots/home.png)
-![Search](screenshots/search.png)
-![Error](screenshots/error.png)
 
 ## Live Demo
 Deployed on Vercel: https://101550625-comp3123-labtest2.vercel.app
